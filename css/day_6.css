@@ -1,0 +1,36 @@
+.text {
+  color: black;
+  text-align: center;
+}
+
+/* Background */
+.container {
+  height: 200px;
+  background-color: red;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zozXBTQ7rOMxUr6WTmbc8OkGcVP1WYq2hMlDWgqHoQ&s=10);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.9;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: black;
+  /* padding: 20px; */
+  padding-left: 30px;
+  padding-right: 20px;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  /* Border */
+  border: 5px solid red;
+  border-bottom-width: 20px;
+  border-top-width: 20px;
+  border-style: double;
+  border-left-width: 20px;
+  border-right-width: 20px;
+  /* border-left-style: dashed; */
+  border-radius: 20px;
+  margin: 50px 500px;
+}
