@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+</head>
+<body>
+    <p id="saroId"></p>
+    <!-- <button onclick="display()">Click</button> -->
+     <button id="paraBtn">Click</button>
+</body>
+<script>
+    let saroDom = document.getElementById("saroId")
+    let paraBtn = document.getElementById("paraBtn")
+   
+
+    // saroDom.innerHTML = "<h1>Saro</h1> <p>Welcome</p>"
+
+    function display() {
+        let saroDom = document.getElementById("saroId")
+        saroDom.innerHTML = "<h1> Saro </h1> <p> Welcome </p>"
+         console.dir(saroDom)
+    }    
+    // paraBtn.onclick = () => {
+    //     saroDom.innerText = "saro"
+    // }
+
+    paraBtn.addEventListener( "click", () => {
+        // saroDom.innerText = "AddEventListenr"
+        display()
+    })
+
+</script>
+</html>

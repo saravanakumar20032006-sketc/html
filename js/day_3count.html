@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="flex justify-center items-center h-screen bg-black">
+        <div class="flex flex-col items-center  shadow-lg rounded-full gap-10">
+            <p class="text-white" id="count">0</p>
+            <div class="flex gap-10">
+                <button id="addBtn" class="px-5 py-2 rounded-lg bg-green-500 ">+</button>
+                <button id="subBtn" class="px-5 py-2 rounded-lg bg-red-500 ">-</button>
+                <button id="resetBtn" class="px-5 py-2 rounded-lg bg-blue-500">Reset</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    let count = document.getElementById("count")
+    let addBtn = document.getElementById("addBtn")
+    let subBtn = document.getElementById("subBtn")
+    let resetBtn = document.getElementById("resetBtn")
+
+    addBtn.addEventListener("click", () => {
+        count.textContent = parseInt(count.textContent) +1
+    })
+
+    subBtn.addEventListener("click", () => {
+        count.textContent = parseInt(count.textContent) - 1
+    })
+
+    resetBtn.addEventListener("click", () => {
+        count.textContent = 0
+    })
+</script>
+</html>
